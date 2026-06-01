@@ -1,0 +1,11 @@
+{
+  "vendor": "Office Depot",
+  "invoice_id": "OD-5514",
+  "submitter": "oscar",
+  "date": "2026-03-22",
+  "currency": "USD",
+  "amount": 5000.0,
+  "category": "office_supplies",
+  "line_items": [{"description": "Bulk supplies order", "amount": 5000.0, "quantity": 1}],
+  "attachment_ref": "receipt-od5514.pdf"
+}

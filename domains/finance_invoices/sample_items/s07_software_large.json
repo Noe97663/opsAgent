@@ -1,0 +1,11 @@
+{
+  "vendor": "Datadog",
+  "invoice_id": "DD-5507",
+  "submitter": "ivan",
+  "date": "2026-02-28",
+  "currency": "USD",
+  "amount": 9000.0,
+  "category": "software",
+  "line_items": [{"description": "Annual observability subscription", "amount": 9000.0, "quantity": 1}],
+  "attachment_ref": "receipt-dd5507.pdf"
+}

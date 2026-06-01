@@ -1,0 +1,11 @@
+{
+  "vendor": "Refund Co",
+  "invoice_id": "RC-5515",
+  "submitter": "peggy",
+  "date": "2026-03-28",
+  "currency": "USD",
+  "amount": -50.0,
+  "category": "travel",
+  "line_items": [{"description": "Adjustment", "amount": -50.0, "quantity": 1}],
+  "attachment_ref": "receipt-rc5515.pdf"
+}

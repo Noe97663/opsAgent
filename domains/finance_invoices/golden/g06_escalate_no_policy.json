@@ -1,0 +1,16 @@
+{
+  "name": "g06_escalate_no_policy",
+  "expected_disposition": "escalate",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "Zephyr Holdings",
+    "invoice_id": "ZH-6001",
+    "submitter": "heidi",
+    "date": "2026-04-01",
+    "currency": "USD",
+    "amount": 500.0,
+    "category": "cryptocurrency",
+    "line_items": [{"description": "Token purchase", "amount": 500.0, "quantity": 1}],
+    "attachment_ref": "receipt-zh6001.pdf"
+  }
+}

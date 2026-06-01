@@ -1,0 +1,11 @@
+{
+  "vendor": "United Airlines",
+  "invoice_id": "UA-5501",
+  "submitter": "alice",
+  "date": "2026-01-15",
+  "currency": "USD",
+  "amount": 250.0,
+  "category": "travel",
+  "line_items": [{"description": "Economy flight SFO-SEA", "amount": 250.0, "quantity": 1}],
+  "attachment_ref": "receipt-ua5501.pdf"
+}

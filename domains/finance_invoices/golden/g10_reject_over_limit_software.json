@@ -1,0 +1,16 @@
+{
+  "name": "g10_reject_over_limit_software",
+  "expected_disposition": "reject",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "BigCloud",
+    "invoice_id": "BC-1010",
+    "submitter": "laura",
+    "date": "2026-03-11",
+    "currency": "USD",
+    "amount": 15000.0,
+    "category": "software",
+    "line_items": [{"description": "Cloud overage", "amount": 15000.0, "quantity": 1}],
+    "attachment_ref": "receipt-bc1010.pdf"
+  }
+}

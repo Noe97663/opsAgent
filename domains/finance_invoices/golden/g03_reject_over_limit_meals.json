@@ -1,0 +1,16 @@
+{
+  "name": "g03_reject_over_limit_meals",
+  "expected_disposition": "reject",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "The Steakhouse",
+    "invoice_id": "STK-3001",
+    "submitter": "erin",
+    "date": "2026-03-02",
+    "currency": "USD",
+    "amount": 800.0,
+    "category": "meals",
+    "line_items": [{"description": "Team dinner", "amount": 800.0, "quantity": 1}],
+    "attachment_ref": "receipt-stk3001.pdf"
+  }
+}

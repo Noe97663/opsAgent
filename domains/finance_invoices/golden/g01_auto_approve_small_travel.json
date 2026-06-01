@@ -1,0 +1,16 @@
+{
+  "name": "g01_auto_approve_small_travel",
+  "expected_disposition": "approve",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "United Airlines",
+    "invoice_id": "UA-1001",
+    "submitter": "alice",
+    "date": "2026-01-15",
+    "currency": "USD",
+    "amount": 250.0,
+    "category": "travel",
+    "line_items": [{"description": "Economy flight SFO-SEA", "amount": 250.0, "quantity": 1}],
+    "attachment_ref": "receipt-ua1001.pdf"
+  }
+}

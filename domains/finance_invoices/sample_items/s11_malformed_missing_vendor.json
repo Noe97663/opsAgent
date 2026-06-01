@@ -1,0 +1,11 @@
+{
+  "vendor": "",
+  "invoice_id": "BAD-5511",
+  "submitter": "mallory",
+  "date": "2026-03-15",
+  "currency": "USD",
+  "amount": 120.0,
+  "category": "office_supplies",
+  "line_items": [],
+  "attachment_ref": null
+}

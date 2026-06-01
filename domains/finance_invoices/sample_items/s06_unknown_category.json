@@ -1,0 +1,11 @@
+{
+  "vendor": "Zephyr Holdings",
+  "invoice_id": "ZH-5506",
+  "submitter": "heidi",
+  "date": "2026-04-01",
+  "currency": "USD",
+  "amount": 500.0,
+  "category": "cryptocurrency",
+  "line_items": [{"description": "Token purchase", "amount": 500.0, "quantity": 1}],
+  "attachment_ref": "receipt-zh5506.pdf"
+}

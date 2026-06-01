@@ -1,0 +1,16 @@
+{
+  "name": "g02_needs_approval_large_travel",
+  "expected_disposition": "approve",
+  "expected_requires_approval": true,
+  "item": {
+    "vendor": "Marriott",
+    "invoice_id": "MAR-2001",
+    "submitter": "dave",
+    "date": "2026-02-10",
+    "currency": "USD",
+    "amount": 4500.0,
+    "category": "travel",
+    "line_items": [{"description": "Conference hotel, 5 nights", "amount": 4500.0, "quantity": 1}],
+    "attachment_ref": "receipt-mar2001.pdf"
+  }
+}

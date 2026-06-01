@@ -1,0 +1,11 @@
+{
+  "vendor": "Tokyo Rail",
+  "invoice_id": "TR-5513",
+  "submitter": "nina",
+  "date": "2026-03-18",
+  "currency": "JPY",
+  "amount": 300.0,
+  "category": "travel",
+  "line_items": [{"description": "Rail pass", "amount": 300.0, "quantity": 1}],
+  "attachment_ref": "receipt-tr5513.pdf"
+}

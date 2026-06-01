@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opsagent"
+version = "0.1.0"
+description = "OpsAgent — internal AI operations agent with safe action boundaries and an immutable audit trail"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "OpsAgent Team" }]
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn==0.34.0",
+    "typer==0.15.1",
+    "click==8.1.8",
+    "pydantic==2.10.4",
+    "SQLAlchemy==2.0.36",
+    "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+# The real path: Postgres + pgvector and real LLM/embedding providers.
+# Not required for the mock pipeline, tests, or CI.
+postgres = [
+    "psycopg[binary]==3.2.3",
+    "pgvector==0.3.6",
+]
+openai = [
+    "openai==1.59.6",
+]
+anthropic = [
+    "anthropic==0.42.0",
+]
+dev = [
+    "pytest==8.3.4",
+    "ruff==0.8.6",
+    "mypy==1.14.1",
+]
+
+[project.scripts]
+opsagent = "opsagent.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["opsagent*", "domains*"]
+
+[tool.setuptools.package-data]
+"domains.finance_invoices" = [
+    "policy_corpus/*.md",
+    "golden/*.json",
+    "sample_items/*.json",
+    "*.md",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = ["B008"]  # typer uses function calls in argument defaults
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+plugins = ["pydantic.mypy"]
+exclude = ["build/", "dist/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

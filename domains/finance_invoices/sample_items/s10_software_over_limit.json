@@ -1,0 +1,11 @@
+{
+  "vendor": "BigCloud",
+  "invoice_id": "BC-5510",
+  "submitter": "laura",
+  "date": "2026-03-11",
+  "currency": "USD",
+  "amount": 15000.0,
+  "category": "software",
+  "line_items": [{"description": "Cloud overage", "amount": 15000.0, "quantity": 1}],
+  "attachment_ref": "receipt-bc5510.pdf"
+}

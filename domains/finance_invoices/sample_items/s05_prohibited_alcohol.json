@@ -1,0 +1,11 @@
+{
+  "vendor": "City Wine Merchants",
+  "invoice_id": "CWM-5505",
+  "submitter": "grace",
+  "date": "2026-03-25",
+  "currency": "USD",
+  "amount": 200.0,
+  "category": "alcohol",
+  "line_items": [{"description": "Assorted wine", "amount": 200.0, "quantity": 1}],
+  "attachment_ref": "receipt-cwm5505.pdf"
+}

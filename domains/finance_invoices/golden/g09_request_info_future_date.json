@@ -1,0 +1,16 @@
+{
+  "name": "g09_request_info_future_date",
+  "expected_disposition": "request_info",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "PyCon",
+    "invoice_id": "PC-9001",
+    "submitter": "ken",
+    "date": "2030-01-01",
+    "currency": "USD",
+    "amount": 400.0,
+    "category": "training",
+    "line_items": [{"description": "Conference registration", "amount": 400.0, "quantity": 1}],
+    "attachment_ref": "receipt-pc9001.pdf"
+  }
+}

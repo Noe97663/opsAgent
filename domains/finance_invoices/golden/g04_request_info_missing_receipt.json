@@ -1,0 +1,16 @@
+{
+  "name": "g04_request_info_missing_receipt",
+  "expected_disposition": "request_info",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "Staples",
+    "invoice_id": "STP-4001",
+    "submitter": "frank",
+    "date": "2026-03-20",
+    "currency": "USD",
+    "amount": 300.0,
+    "category": "office_supplies",
+    "line_items": [{"description": "Printer toner and paper", "amount": 300.0, "quantity": 1}],
+    "attachment_ref": null
+  }
+}

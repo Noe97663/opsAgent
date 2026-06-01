@@ -1,0 +1,16 @@
+{
+  "name": "g08_auto_approve_small_meals",
+  "expected_disposition": "approve",
+  "expected_requires_approval": false,
+  "item": {
+    "vendor": "Corner Cafe",
+    "invoice_id": "CC-8001",
+    "submitter": "judy",
+    "date": "2026-04-05",
+    "currency": "USD",
+    "amount": 60.0,
+    "category": "meals",
+    "line_items": [{"description": "Working lunch", "amount": 60.0, "quantity": 1}],
+    "attachment_ref": null
+  }
+}

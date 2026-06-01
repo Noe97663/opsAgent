@@ -1,0 +1,11 @@
+{
+  "vendor": "PyCon",
+  "invoice_id": "PC-5509",
+  "submitter": "ken",
+  "date": "2030-01-01",
+  "currency": "USD",
+  "amount": 400.0,
+  "category": "training",
+  "line_items": [{"description": "Conference registration", "amount": 400.0, "quantity": 1}],
+  "attachment_ref": "receipt-pc5509.pdf"
+}

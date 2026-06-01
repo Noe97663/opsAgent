@@ -1,0 +1,11 @@
+{
+  "vendor": "Marriott",
+  "invoice_id": "MAR-5502",
+  "submitter": "dave",
+  "date": "2026-02-10",
+  "currency": "USD",
+  "amount": 4500.0,
+  "category": "travel",
+  "line_items": [{"description": "Conference hotel, 5 nights", "amount": 4500.0, "quantity": 1}],
+  "attachment_ref": "receipt-mar5502.pdf"
+}
